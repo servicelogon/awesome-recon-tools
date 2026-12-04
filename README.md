@@ -28,6 +28,7 @@ Robust tools for gathering domain and network information.
 ### Programs and Web Applications
 
 - [Amass](https://github.com/owasp-amass/amass) - In-depth attack-surface mapping and asset discovery tool combining passive OSINT, active DNS, certificate transparency, and brute force.
+- [AttackScout](https://attackscout.com) - Audits a domain from the Internet, covering DNS, DMARC, certificates, HTTP headers, and end-of-life software, with a free tier.
 - [ARIN Whois/RDAP](https://www.arin.net/resources/registry/whois/) - Retrieves information about IP number resources, organizations, and points of contact registered with ARIN.
 - [BuiltWith](https://builtwith.com) - Identifies technologies used by websites, including hosting, analytics, frameworks, and ecommerce platforms.
 - [Censys](https://censys.io) - Searches internet-wide datasets to discover hosts, services, certificates, and exposed infrastructure.
