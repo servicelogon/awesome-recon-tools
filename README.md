@@ -89,6 +89,7 @@ Tools for gathering personal information, social-network information, and email-
 - [Hunter.io](https://hunter.io) - Finds and verifies email addresses associated with a domain.
 - [Maigret](https://github.com/soxoj/maigret) - Username OSINT tool that checks thousands of sites for matching accounts and profiles.
 - [PeekYou](https://peekyou.com) - Searches publicly available information associated with people and online identities.
+- [UserSearch](https://usersearch.com/) - Searches usernames, email addresses and phone numbers through integrated OSINT providers; limited username checks need no account, while full access requires an account and premium data is paid.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X data API for search, follower export, and monitoring.
 
 ### Linux CLI / Kali
