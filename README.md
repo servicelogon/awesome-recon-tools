@@ -90,6 +90,7 @@ Tools for gathering personal information, social-network information, and email-
 - [Maigret](https://github.com/soxoj/maigret) - Username OSINT tool that checks thousands of sites for matching accounts and profiles.
 - [PeekYou](https://peekyou.com) - Searches publicly available information associated with people and online identities.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X data API for search, follower export, and monitoring.
+- [Proofile](https://proofile.ai/) - AI-assisted public-records, social handle, and corporate due diligence OSINT dossier platform with free previews.
 
 ### Linux CLI / Kali
 
