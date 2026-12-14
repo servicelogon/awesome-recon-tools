@@ -45,6 +45,7 @@ Robust tools for gathering domain and network information.
 - [Nmap](https://nmap.org) - Network discovery and security auditing tool for host discovery, port scanning, and service detection.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based scanner for validating vulnerabilities and exposures discovered during reconnaissance.
 - [Professional Toolset](https://network-tools.com) - Provides ping, traceroute, HTTP header inspection, and other network utilities.
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Performs live passive domain posture checks across DMARC, SPF, DNSSEC, CAA, and RFC 9116 security.txt.
 - [SecurityTrails](https://securitytrails.com) - Provides historical DNS, WHOIS, and passive DNS data for investigating infrastructure history.
 - [Shodan](https://shodan.io) - Internet intelligence search engine for discovering internet-connected systems, services, and exposed devices.
 - [SpiderFoot](https://github.com/smicallef/spiderfoot) - Automated OSINT collection and attack-surface reconnaissance framework.
