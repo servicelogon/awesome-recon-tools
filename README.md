@@ -27,6 +27,7 @@ Robust tools for gathering domain and network information.
 
 ### Programs and Web Applications
 
+- [AllInOneTools Subdomain Checker](https://allinonetools.net/subdomain-checker/) - Free web tool that finds public subdomains from certificate transparency logs and DNS, shows which still resolve and flags dangling CNAMEs.
 - [Amass](https://github.com/owasp-amass/amass) - In-depth attack-surface mapping and asset discovery tool combining passive OSINT, active DNS, certificate transparency, and brute force.
 - [ARIN Whois/RDAP](https://www.arin.net/resources/registry/whois/) - Retrieves information about IP number resources, organizations, and points of contact registered with ARIN.
 - [BuiltWith](https://builtwith.com) - Identifies technologies used by websites, including hosting, analytics, frameworks, and ecommerce platforms.
